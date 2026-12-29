@@ -2,7 +2,7 @@
 
 A developer’s blog, and a blank page for whoever reads it.
 
-**Live:** https://LIVE
+**Live:** https://kai-jet-phi.vercel.app
 
 ## What it does
 

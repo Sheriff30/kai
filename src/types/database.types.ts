@@ -29,8 +29,8 @@ export type Database = {
           tags?: string[];
           published_on: string;
           is_listed?: boolean;
-          words_en?: never;
-          words_ar?: never;
+          words_en?: unknown;
+          words_ar?: unknown;
         };
         Update: {
           slug?: string;
@@ -43,8 +43,8 @@ export type Database = {
           tags?: string[];
           published_on?: string;
           is_listed?: boolean;
-          words_en?: never;
-          words_ar?: never;
+          words_en?: unknown;
+          words_ar?: unknown;
         };
         Relationships: [];
       };
