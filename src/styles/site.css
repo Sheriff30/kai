@@ -1,0 +1,385 @@
+/* The design's own blue, and the boxes of the callouts. */
+:root {
+  --sky: #93cefc;
+  --sky-ink: #1c5c91;
+  --tip: #e9f5ea;
+  --tip-line: #9dd3a9;
+  --tip-ink: #008531;
+  --warning: #fff5e1;
+  --warning-line: #facc79;
+  --warning-ink: #b86f00;
+  --info: #e1f1fe;
+  --info-line: #93cefc;
+  --info-ink: #2a77b0;
+  --code-string: #1a6b36;
+  --code-value: #8a3b00;
+}
+
+.dark {
+  --sky: #75b0de;
+  --sky-ink: #93cefc;
+  --tip: #132a18;
+  --tip-line: #008531;
+  --tip-ink: #5fd38a;
+  --warning: #4a3003;
+  --warning-line: #ea9806;
+  --warning-ink: #facc79;
+  --info: #022b4a;
+  --info-line: #75b0de;
+  --info-ink: #93cefc;
+  --code-string: #8fdcab;
+  --code-value: #facc79;
+}
+
+@theme inline {
+  --color-sky: var(--sky);
+  --color-sky-ink: var(--sky-ink);
+}
+
+@utility title {
+  @apply text-[32px] leading-10.5 font-extrabold tracking-[-0.5px] text-fg rtl:tracking-normal;
+}
+
+/* Where the keyboard is: a gap, then a blue line. */
+@utility ring-sky {
+  outline: none;
+
+  &:focus-visible {
+    box-shadow:
+      0 0 0 2px var(--canvas),
+      0 0 0 4px var(--sky-ink);
+  }
+}
+
+/* A blue marker under the words. */
+.greeting {
+  width: fit-content;
+  background: linear-gradient(var(--sky) 0 0) 0 30px / 100% 8px no-repeat;
+}
+
+/* Two thin lines that hang from the bar, all the way down. */
+.column {
+  position: relative;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    width: 1px;
+    background: var(--border);
+  }
+  &::before {
+    inset-inline-start: 4px;
+  }
+  &::after {
+    inset-inline-end: 4px;
+  }
+
+  @media (width >= 48rem) {
+    &::before {
+      inset-inline-start: 9px;
+    }
+    &::after {
+      inset-inline-end: 9px;
+    }
+  }
+}
+
+.weave {
+  position: absolute;
+  z-index: -1;
+  width: 423px;
+  height: 423px;
+  background: url('/shapes/pattern-light.svg');
+
+  .dark & {
+    background-image: url('/shapes/pattern-dark.svg');
+  }
+
+  @media (width < 64rem) {
+    display: none;
+  }
+}
+.weave-start {
+  top: 227px;
+  inset-inline-start: -212px;
+}
+.weave-end {
+  top: 0;
+  inset-inline-end: -211px;
+}
+
+/* On the way in, the two turn into their places. */
+@media (prefers-reduced-motion: no-preference) {
+  .weave {
+    animation: turn-in 1.1s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .greeting {
+    animation: underline 0.7s 0.15s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+}
+@keyframes turn-in {
+  from {
+    opacity: 0;
+    rotate: 45deg;
+  }
+}
+@keyframes underline {
+  from {
+    background-size: 0 8px;
+  }
+}
+
+.bar-account > * {
+  height: 2.5rem;
+  border-color: var(--border);
+}
+
+/* How far down the article somebody is. The browser moves it by itself as the page scrolls. */
+.reading-line {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 40;
+  height: 3px;
+  background: var(--sky);
+  transform-origin: 0 0;
+  scale: 0 1;
+
+  [dir='rtl'] & {
+    transform-origin: 100% 0;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    animation: read linear;
+    animation-timeline: scroll();
+  }
+}
+@keyframes read {
+  to {
+    scale: 1 1;
+  }
+}
+
+/* Markdown, as the design's guide shows it. */
+.prose {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  line-height: 1.6875rem;
+  letter-spacing: -0.2px;
+  color: var(--fg-muted);
+  overflow-wrap: anywhere;
+
+  [dir='rtl'] & {
+    line-height: 2rem;
+    letter-spacing: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--fg);
+    letter-spacing: -0.5px;
+    scroll-margin-top: 1.5rem;
+  }
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 3.25rem;
+  }
+  h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 2.25rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.9375rem;
+  }
+  h4,
+  h5 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.625rem;
+  }
+  h6 {
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.6875rem;
+  }
+  hr {
+    width: 100%;
+    margin-block: 0.75rem;
+    border-color: var(--border);
+  }
+  strong {
+    font-weight: 600;
+    color: var(--fg);
+  }
+  ul,
+  ol {
+    padding-inline-start: 1.375rem;
+  }
+  ul {
+    list-style: disc;
+  }
+  ol {
+    list-style: decimal;
+  }
+  li::marker {
+    font-weight: 600;
+    color: var(--sky-ink);
+  }
+  .contains-task-list {
+    padding: 0;
+    list-style: none;
+  }
+  a {
+    font-weight: 500;
+    color: var(--fg);
+    border-bottom: 3px solid var(--sky);
+  }
+  code {
+    padding: 0 0.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    color: var(--fg);
+    background: var(--border);
+    border-radius: 0.25rem;
+  }
+  pre {
+    overflow-x: auto;
+    padding: 0.75rem;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+
+    .dark & {
+      background: var(--canvas);
+    }
+
+    code {
+      padding: 0;
+      font-size: 1rem;
+      line-height: 1.46rem;
+      letter-spacing: -0.4px;
+      background: none;
+    }
+  }
+  blockquote {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    padding: 0.375rem 0.75rem;
+    margin-inline-start: -4px;
+    color: var(--fg);
+    border-inline-start: 4px solid var(--border-strong);
+  }
+  .figure {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    text-align: center;
+
+    img {
+      width: 100%;
+      border-radius: 0.75rem;
+    }
+  }
+  .table-box {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+  }
+  table {
+    width: 100%;
+    font-size: 1rem;
+  }
+  th,
+  td {
+    padding: 0.375rem 1rem;
+    text-align: start;
+  }
+  th {
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: var(--fg);
+  }
+  td {
+    border-top: 1px solid var(--border);
+  }
+  :is(th, td) + * {
+    border-inline-start: 1px solid var(--border);
+  }
+}
+
+/* An article's introduction stands apart from the rest. */
+.prose-article > hr:first-of-type {
+  margin-block: 1.25rem;
+}
+
+.callout {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: var(--ground);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+
+  > span {
+    margin-top: 3px;
+    color: var(--ink);
+  }
+  strong {
+    display: block;
+    margin-bottom: 0.375rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.625rem;
+    letter-spacing: -0.5px;
+  }
+}
+.callout-tip {
+  --ground: var(--tip);
+  --line: var(--tip-line);
+  --ink: var(--tip-ink);
+}
+.callout-warning {
+  --ground: var(--warning);
+  --line: var(--warning-line);
+  --ink: var(--warning-ink);
+}
+.callout-info {
+  --ground: var(--info);
+  --line: var(--info-line);
+  --ink: var(--info-ink);
+}
+
+/* Code: a few colours are enough. */
+.hljs-comment {
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-name,
+.hljs-selector-class,
+.hljs-selector-tag {
+  color: var(--sky-ink);
+}
+.hljs-string,
+.hljs-template-variable {
+  color: var(--code-string);
+}
+.hljs-attr,
+.hljs-attribute,
+.hljs-title,
+.hljs-number,
+.hljs-literal {
+  color: var(--code-value);
+}

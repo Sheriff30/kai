@@ -1,0 +1,199 @@
+{
+  "site": {
+    "name": "Kai’s Blog",
+    "description": "A front-end developer’s notebook: articles, books, mountains, and a page of your own to write on.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu",
+    "line": "a front-end developer’s notebook"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "write": "Your pages"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Please enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "gone": "That one isn’t there any more.",
+    "tooMany": "That’s a lot in ten minutes. Take a breath, then go on.",
+    "full": "You have a hundred pages. Delete one to start another."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "home": "Home",
+    "blog": "Blog",
+    "about": "About",
+    "newsletter": "Newsletter",
+    "write": "Write a page"
+  },
+  "home": {
+    "hello": "Hi, I’m Kai 👋",
+    "one": "I’m on a journey to become a front-end web developer. I love building little projects, trying out new coding techniques, and sharing what I learn along the way. When I’m not at my desk, you’ll find me reading, hiking through the mountains, or challenging myself on rock-climbing walls.",
+    "two": "I started this blog to document my progress, keep myself accountable, and hopefully inspire anyone else who’s learning to code. Welcome to my corner of the internet, and thanks for stopping by!",
+    "latest": "Latest Articles",
+    "all": "View all articles"
+  },
+  "blog": {
+    "title": "My Articles",
+    "text": "Below are all my recent blog posts. Click on any title to read the full article.",
+    "search": "Search the articles",
+    "found": "Nothing about “{query}”. | One article about “{query}”. | {count} articles about “{query}”.",
+    "about": "Articles about {tag}.",
+    "clear": "Show all",
+    "published": "Published {date}",
+    "minutes": "a minute to read | a minute to read | {count} minutes to read",
+    "next": "Read next"
+  },
+  "tags": {
+    "life": "Life",
+    "books": "Books",
+    "css": "CSS",
+    "html": "HTML",
+    "javascript": "JavaScript",
+    "tools": "Tools"
+  },
+  "talk": {
+    "title": "What do you think? | What do you think? One comment so far | What do you think? {count} comments so far",
+    "clap": "Applause, {count}",
+    "heart": "Love it, {count}",
+    "idea": "Gave me an idea, {count}",
+    "mountain": "Worth the climb, {count}",
+    "name": "Your name",
+    "body": "Say something",
+    "answer": "Your answer",
+    "send": "Post it",
+    "reply": "Answer",
+    "remove": "Delete",
+    "done": "Posted. Thank you!"
+  },
+  "about": {
+    "title": "About Me",
+    "text": "Hi, I’m Kai! Ever since I can remember, I’ve had a passion for creativity and problem-solving. That’s what led me to the world of front-end web development. There’s something magical about seeing an idea come to life in the browser—whether it’s a simple layout experiment or a complex interface for a bigger project.",
+    "reading": "When I’m not coding, I love getting lost in a good book. My taste is pretty eclectic: I’ll happily read everything from fantasy novels to biographies of tech pioneers. Reading helps me unwind and often sparks new ideas for my coding projects.",
+    "outside": "Another big passion of mine is the great outdoors. Hiking allows me to disconnect from the digital world and reconnect with nature. I love challenging hikes with rewarding views at the top. And if I’m not on the trails, you might catch me rock climbing. The combination of mental focus and physical endurance is a perfect parallel to tackling tough coding challenges!",
+    "books": "Some of my favorite books:",
+    "book": {
+      "one": "“The Pragmatic Programmer” by Andrew Hunt and David Thomas (for helpful insights into software development)",
+      "two": "“Ready Player One” by Ernest Cline (for some futuristic escapism)",
+      "three": "“The Hobbit” by J.R.R. Tolkien (for a bit of fantasy fun)",
+      "four": "“Educated” by Tara Westover (for incredible inspiration)"
+    },
+    "desk": "I absolutely love my workspace as a place that inspires me to do my best work, so I thought I’d share it with you:",
+    "picture": "A white desk by a window, with a big screen, plants and shelves of small things",
+    "end": "I hope this blog not only documents my growth but also helps others see that coding can be for everyone. Thanks for joining me on this journey!",
+    "follow": "Follow me"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "Want to stay updated on my latest articles, coding tutorials, and personal adventures? Sign up for my newsletter! It’s a simple way to keep track of new posts and occasional coding tips I discover. Just drop your email in the sign-up box, and I’ll send you updates whenever there’s something new to share.",
+    "invite": "I’d love to have you along for the ride and also hear about your own journey!",
+    "email": "Email Address",
+    "send": "Stay updated",
+    "in": "You’re subscribed!",
+    "leave": "Unsubscribe",
+    "promise": "Unsubscribe anytime. No spam, I promise 🙂",
+    "leaveTitle": "Leaving?",
+    "leaveText": "One press, and your address is gone from the list. No questions.",
+    "out": "You’re off the list. The blog stays open."
+  },
+  "write": {
+    "title": "Title",
+    "heading": "Your pages",
+    "text": "A blank page of your own: write in Markdown, see it as you go, and share it when it’s ready. You don’t need an account.",
+    "new": "Start a page",
+    "untitled": "No title yet",
+    "shared": "shared",
+    "private": "only you",
+    "kept": "Saved",
+    "keeping": "Saving…",
+    "failed": "Not saved. Check your connection, and keep typing.",
+    "words": "No words | One word | {count} words",
+    "share": "Share it",
+    "isShared": "Whoever has the link can read this page.",
+    "open": "Open it",
+    "copy": "Copy the link",
+    "copied": "Copied.",
+    "download": "Download as a .md file",
+    "body": "Your page, in Markdown",
+    "write": "Write",
+    "read": "Read",
+    "tools": "Shape the text",
+    "tool": {
+      "bold": "Bold",
+      "italic": "Italic",
+      "code": "Code",
+      "heading": "Heading",
+      "list": "List",
+      "numbers": "Numbered list",
+      "quote": "Quote",
+      "link": "Link",
+      "picture": "Picture",
+      "tip": "Tip box",
+      "block": "Block of code",
+      "table": "Table"
+    },
+    "guide": "How to shape a page",
+    "sure": "Delete it for good?",
+    "remove": "Delete",
+    "keep": "Keep it",
+    "byVisitor": "Written by a visitor of this blog.",
+    "yours": "Write yours",
+    "sampleTitle": "My first page",
+    "sample": "This is your page. **Change anything**, and watch it change beside you.\n\n---\n\n## Three things to try\n\n1. Select a word and press the **B** above.\n2. Paste some code:\n\n```js\nconst hello = (who) => `Hello, ${who}!`;\n```\n\n3. Tick *Share it*, and send somebody the link.\n\n> **Tip: Nothing gets lost**\n> The page keeps itself a moment after you stop typing.\n"
+  }
+}
